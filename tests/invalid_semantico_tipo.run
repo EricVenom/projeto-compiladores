@@ -1,0 +1,4 @@
+int series = 3;
+string nome = "Rodagem";
+float total = series + nome;
+correr(nome, 5.0);

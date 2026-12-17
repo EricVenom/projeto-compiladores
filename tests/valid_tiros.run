@@ -1,0 +1,18 @@
+// Treino intervalado: 5 tiros de 1km
+string treino = "Tiros de 1km";
+int series = 5;
+float distancia = 1.0;
+float pace_alvo = 4.5;
+float pace_desacel = 6.3;
+
+mostrar(treino);
+
+for (int i = 1; i <= series; i = i + 1) {
+    correr(distancia, pace_alvo);
+
+    if (i < series) {
+        descansar(2.0);
+    } else {
+        correr(0.5, pace_desacel);
+    }
+}

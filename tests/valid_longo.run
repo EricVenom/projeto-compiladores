@@ -1,0 +1,18 @@
+string titulo = "Longo com calculo";
+float bonus;
+int voltas = 3;
+float resultado = -pow(2.5, 2) + (15 % 4) * -2;
+float ritmo = 20 / 3 % 2 + 5.0;
+bonus = 17 % 5 + 2 * 3;
+
+mostrar(titulo);
+mostrar(resultado);
+mostrar(ritmo);
+mostrar(bonus);
+
+for (int v = 1; v <= voltas; v = v + 1) {
+    correr(2.0, ritmo);
+    if (v == 2) {
+        descansar(1.5);
+    }
+}

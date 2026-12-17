@@ -1,0 +1,3 @@
+int series = 5;
+float distancia = 1.0 @;
+correr(distancia, 5.0);

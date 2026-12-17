@@ -1,0 +1,2 @@
+float distancia = 2.0;
+correr(distancia, pace_inexistente);

@@ -1,0 +1,6 @@
+int voltas = 2;
+if (voltas > 1) {
+    float pace_extra = 4.5;
+    correr(1.0, pace_extra);
+}
+mostrar(pace_extra);
