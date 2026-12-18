@@ -1,0 +1,37 @@
+// Planilha de treino: preparatorio para os 10 km
+string atleta = "Raul";
+string treino = "Tiros + progressivo";
+float pace_base = 6.0;
+int tiros = 4;
+
+mostrar(atleta + " - " + treino);
+
+// Aquecimento leve
+correr(1.5, pace_base + 1.0);
+
+// Tiros de 800 m com descanso entre eles
+for (int i = 1; i <= tiros; i = i + 1) {
+    correr(0.8, 4.5);
+    if (i < tiros) {
+        descansar(2.0);
+    } else {
+        mostrar("ultimo tiro concluido");
+    }
+}
+
+// Progressivo: reduz 0,2 min/km ate chegar no pace alvo
+float pace = pace_base;
+int km = 0;
+while (pace > 5.0 && km < 10) {
+    correr(1.0, pace);
+    pace = pace - 0.2;
+    km = km + 1;
+}
+
+if (pace <= 5.0 || km >= 5) {
+    mostrar("meta de ritmo atingida");
+}
+
+// Desaceleracao final
+correr(1.0, pace_base + 1.5);
+mostrar("treino finalizado");

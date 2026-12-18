@@ -1,0 +1,5 @@
+float pace = 5.0;
+for (int i = 1; i <= 2; i = i + 1) {
+    correr(1.0, pace);
+}
+if (pace < 6.0 && !(pace == 0.0)) { mostrar("ok"); }
