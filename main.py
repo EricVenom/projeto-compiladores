@@ -12,7 +12,6 @@ from semantic_analyzer import SemanticAnalyzer
 
 
 def traduzir_mensagem(msg: str) -> str:
-    """Traduz as mensagens padrão do ANTLR para português."""
     msg = msg.replace("<EOF>", "fim do arquivo")
     if "token recognition error at:" in msg:
         return msg.replace("token recognition error at:", "caractere inválido:")
@@ -32,7 +31,6 @@ def traduzir_mensagem(msg: str) -> str:
 
 
 def trecho_fonte(lines: list[str], line: int, column: int | None = None) -> str:
-    """Mostra a linha do código-fonte (com ^ na coluna, se conhecida)."""
     if not 1 <= line <= len(lines):
         return ""
     text = lines[line - 1].rstrip("\r\n")
@@ -79,7 +77,6 @@ def main():
         sys.exit(2)
     input_stream = FileStream(filepath, encoding="utf-8")
 
-    # 1. Análise Léxica
     lex_errors = CollectingErrorListener("léxico", lines)
     lexer = RunDSLLexer(input_stream)
     lexer.removeErrorListeners()
@@ -90,7 +87,6 @@ def main():
         print("\n".join(lex_errors.errors))
         sys.exit(1)
 
-    # 2. Análise Sintática + construção da AST
     syn_errors = CollectingErrorListener("sintático", lines)
     parser = RunDSLParser(tokens)
     parser.removeErrorListeners()
@@ -106,13 +102,11 @@ def main():
         print(format_ast(ast))
         print("===========\n")
 
-    # 3. Análise Semântica
     sem_errors = SemanticAnalyzer().analyze(ast)
     if sem_errors:
         print("\n".join(anexar_trecho(e, lines) for e in sem_errors))
         sys.exit(1)
 
-    # 4. Backend (Interpretador)
     try:
         Interpreter().execute(ast)
     except RuntimeError as exc:
