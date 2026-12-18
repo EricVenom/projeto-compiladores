@@ -75,33 +75,21 @@ class Interpreter:
 
         elif isinstance(node, IfStmt):
             if self._eval_logic(node.condition):
-                self.env.push_scope()
-                for stmt in node.then_body:
-                    self._exec_stmt(stmt)
-                self.env.pop_scope()
+                self._exec_block(node.then_body)
             elif node.else_body is not None:
-                self.env.push_scope()
-                for stmt in node.else_body:
-                    self._exec_stmt(stmt)
-                self.env.pop_scope()
+                self._exec_block(node.else_body)
 
         elif isinstance(node, ForStmt):
             self.env.push_scope()
             self._exec_stmt(node.init)
             while self._eval_logic(node.condition):
-                self.env.push_scope()
-                for stmt in node.body:
-                    self._exec_stmt(stmt)
-                self.env.pop_scope()
+                self._exec_block(node.body)
                 self._exec_stmt(node.update)
             self.env.pop_scope()
 
         elif isinstance(node, WhileStmt):
             while self._eval_logic(node.condition):
-                self.env.push_scope()
-                for stmt in node.body:
-                    self._exec_stmt(stmt)
-                self.env.pop_scope()
+                self._exec_block(node.body)
 
         elif isinstance(node, RunCmd):
             dist = float(self._eval_expr(node.distance))
@@ -123,9 +111,15 @@ class Interpreter:
         elif isinstance(node, ShowCmd):
             print(f"[INFO]      {self._eval_expr(node.expr)}")
 
+    def _exec_block(self, body):
+        self.env.push_scope()
+        for stmt in body:
+            self._exec_stmt(stmt)
+        self.env.pop_scope()
+
     def _eval_logic(self, node) -> bool:
         if isinstance(node, LogicBin):
-            if node.op == "&&":  # curto-circuito
+            if node.op == "&&":
                 return self._eval_logic(node.left) and self._eval_logic(node.right)
             return self._eval_logic(node.left) or self._eval_logic(node.right)
         if isinstance(node, NotExpr):
