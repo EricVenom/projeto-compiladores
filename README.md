@@ -105,6 +105,7 @@ Ao final, é impresso o resumo: distância total (km) e tempo total (min).
 - `==` e `!=` comparam números com números ou string com string; `< > <= >=` apenas números.
 - Atribuição exige tipo compatível com o da variável.
 - Condições (`if`, `for`, `while`) combinam comparações com `&&`, `||` e `!` (precedência `!` > `&&` > `||`, com curto-circuito); parênteses agrupam.
+- A linguagem não limita o número de iterações: um `while` cuja condição nunca se torna falsa executa indefinidamente.
 
 ### Gramática (EBNF)
 
