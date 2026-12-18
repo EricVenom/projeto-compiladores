@@ -9,7 +9,6 @@ from ast_nodes import (
     LogicBin,
     LogicExpr,
     NotExpr,
-    WhileStmt,
     PowExpr,
     Program,
     RestCmd,
@@ -19,6 +18,7 @@ from ast_nodes import (
     UnaryExpr,
     VarDecl,
     VarRef,
+    WhileStmt,
 )
 
 

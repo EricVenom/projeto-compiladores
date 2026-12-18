@@ -7,9 +7,7 @@ from ast_nodes import (
     IfStmt,
     IntLit,
     LogicBin,
-    LogicExpr,
     NotExpr,
-    WhileStmt,
     PowExpr,
     Program,
     RestCmd,
@@ -19,6 +17,7 @@ from ast_nodes import (
     UnaryExpr,
     VarDecl,
     VarRef,
+    WhileStmt,
 )
 
 NUMERIC_TYPES = {"int", "float"}

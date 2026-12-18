@@ -6,9 +6,7 @@ from ast_nodes import (
     IfStmt,
     IntLit,
     LogicBin,
-    LogicExpr,
     NotExpr,
-    WhileStmt,
     PowExpr,
     Program,
     RestCmd,
@@ -18,6 +16,7 @@ from ast_nodes import (
     UnaryExpr,
     VarDecl,
     VarRef,
+    WhileStmt,
 )
 
 DEFAULT_VALUES = {"int": 0, "float": 0.0, "string": ""}
