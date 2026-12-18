@@ -6,7 +6,10 @@ from ast_nodes import (
     ForStmt,
     IfStmt,
     IntLit,
+    LogicBin,
     LogicExpr,
+    NotExpr,
+    WhileStmt,
     PowExpr,
     Program,
     RestCmd,
@@ -61,6 +64,13 @@ class ASTBuilder(RunDSLVisitor):
             line=ctx.start.line,
         )
 
+    def visitLacoWhile(self, ctx):
+        return WhileStmt(
+            condition=self.visit(ctx.exprLogica()),
+            body=self.visit(ctx.bloco()),
+            line=ctx.start.line,
+        )
+
     def visitBloco(self, ctx):
         return [self.visit(c) for c in ctx.comando()]
 
@@ -77,13 +87,35 @@ class ASTBuilder(RunDSLVisitor):
     def visitCmdMostrar(self, ctx):
         return ShowCmd(expr=self.visit(ctx.expr()), line=ctx.start.line)
 
-    def visitExprLogica(self, ctx):
+    def visitCondCmp(self, ctx):
         return LogicExpr(
             op=ctx.op.text,
             left=self.visit(ctx.expr(0)),
             right=self.visit(ctx.expr(1)),
             line=ctx.start.line,
         )
+
+    def visitCondAnd(self, ctx):
+        return LogicBin(
+            op="&&",
+            left=self.visit(ctx.exprLogica(0)),
+            right=self.visit(ctx.exprLogica(1)),
+            line=ctx.start.line,
+        )
+
+    def visitCondOr(self, ctx):
+        return LogicBin(
+            op="||",
+            left=self.visit(ctx.exprLogica(0)),
+            right=self.visit(ctx.exprLogica(1)),
+            line=ctx.start.line,
+        )
+
+    def visitCondNot(self, ctx):
+        return NotExpr(operand=self.visit(ctx.exprLogica()), line=ctx.start.line)
+
+    def visitCondParens(self, ctx):
+        return self.visit(ctx.exprLogica())
 
     def visitAddSub(self, ctx):
         return BinaryExpr(

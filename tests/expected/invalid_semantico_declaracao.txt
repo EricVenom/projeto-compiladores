@@ -1,0 +1,2 @@
+[Erro semântico] Linha 2: variável 'pace_inexistente' não declarada.
+    2 | correr(distancia, pace_inexistente);

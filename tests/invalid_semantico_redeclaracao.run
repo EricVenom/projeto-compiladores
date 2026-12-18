@@ -1,0 +1,3 @@
+// Variavel declarada duas vezes no mesmo escopo
+float pace = 5.0;
+float pace = 6.0;

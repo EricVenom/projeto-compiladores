@@ -40,6 +40,13 @@ class ForStmt:
 
 
 @dataclass
+class WhileStmt:
+    condition: object
+    body: list
+    line: int
+
+
+@dataclass
 class RunCmd:
     distance: object
     pace: object
@@ -63,6 +70,20 @@ class LogicExpr:
     op: str
     left: object
     right: object
+    line: int
+
+
+@dataclass
+class LogicBin:
+    op: str  # "&&" ou "||"
+    left: object
+    right: object
+    line: int
+
+
+@dataclass
+class NotExpr:
+    operand: object
     line: int
 
 

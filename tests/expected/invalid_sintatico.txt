@@ -1,0 +1,3 @@
+[Erro sintático] Linha 2, coluna 12: token inesperado ')'; esperado: {'pow', '+', '-', '(', FLOAT, INT, STRING, ID}
+    2 | correr(1.0, );
+      |             ^

@@ -10,58 +10,69 @@ else:
 
 def serializedATN():
     return [
-        4,1,34,157,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        4,1,38,186,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
         6,2,7,7,7,2,8,7,8,2,9,7,9,2,10,7,10,2,11,7,11,2,12,7,12,2,13,7,13,
-        1,0,5,0,30,8,0,10,0,12,0,33,9,0,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,
-        1,1,1,1,1,1,1,1,1,1,3,1,48,8,1,1,2,1,2,1,2,1,2,3,2,54,8,2,1,3,1,
-        3,1,3,1,3,1,4,1,4,1,5,1,5,1,5,1,5,1,5,1,5,1,5,3,5,69,8,5,1,6,1,6,
-        1,6,1,6,1,6,1,6,1,6,1,6,1,6,1,6,1,7,1,7,5,7,83,8,7,10,7,12,7,86,
-        9,7,1,7,1,7,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,1,8,
-        1,8,1,8,1,8,1,8,3,8,107,8,8,1,9,1,9,1,9,1,9,1,10,1,10,1,10,1,10,
-        1,10,1,10,5,10,119,8,10,10,10,12,10,122,9,10,1,11,1,11,1,11,1,11,
-        1,11,1,11,5,11,130,8,11,10,11,12,11,133,9,11,1,12,1,12,1,12,3,12,
-        138,8,12,1,13,1,13,1,13,1,13,1,13,1,13,1,13,1,13,1,13,1,13,1,13,
-        1,13,1,13,1,13,1,13,3,13,155,8,13,1,13,0,2,20,22,14,0,2,4,6,8,10,
-        12,14,16,18,20,22,24,26,0,4,1,0,1,3,1,0,11,16,1,0,18,19,1,0,20,22,
-        160,0,31,1,0,0,0,2,47,1,0,0,0,4,49,1,0,0,0,6,55,1,0,0,0,8,59,1,0,
-        0,0,10,61,1,0,0,0,12,70,1,0,0,0,14,80,1,0,0,0,16,106,1,0,0,0,18,
-        108,1,0,0,0,20,112,1,0,0,0,22,123,1,0,0,0,24,137,1,0,0,0,26,154,
-        1,0,0,0,28,30,3,2,1,0,29,28,1,0,0,0,30,33,1,0,0,0,31,29,1,0,0,0,
-        31,32,1,0,0,0,32,34,1,0,0,0,33,31,1,0,0,0,34,35,5,0,0,1,35,1,1,0,
-        0,0,36,37,3,4,2,0,37,38,5,27,0,0,38,48,1,0,0,0,39,40,3,6,3,0,40,
-        41,5,27,0,0,41,48,1,0,0,0,42,48,3,10,5,0,43,48,3,12,6,0,44,45,3,
-        16,8,0,45,46,5,27,0,0,46,48,1,0,0,0,47,36,1,0,0,0,47,39,1,0,0,0,
-        47,42,1,0,0,0,47,43,1,0,0,0,47,44,1,0,0,0,48,3,1,0,0,0,49,50,3,8,
-        4,0,50,53,5,32,0,0,51,52,5,17,0,0,52,54,3,20,10,0,53,51,1,0,0,0,
-        53,54,1,0,0,0,54,5,1,0,0,0,55,56,5,32,0,0,56,57,5,17,0,0,57,58,3,
-        20,10,0,58,7,1,0,0,0,59,60,7,0,0,0,60,9,1,0,0,0,61,62,5,4,0,0,62,
-        63,5,23,0,0,63,64,3,18,9,0,64,65,5,24,0,0,65,68,3,14,7,0,66,67,5,
-        5,0,0,67,69,3,14,7,0,68,66,1,0,0,0,68,69,1,0,0,0,69,11,1,0,0,0,70,
-        71,5,6,0,0,71,72,5,23,0,0,72,73,3,4,2,0,73,74,5,27,0,0,74,75,3,18,
-        9,0,75,76,5,27,0,0,76,77,3,6,3,0,77,78,5,24,0,0,78,79,3,14,7,0,79,
-        13,1,0,0,0,80,84,5,25,0,0,81,83,3,2,1,0,82,81,1,0,0,0,83,86,1,0,
-        0,0,84,82,1,0,0,0,84,85,1,0,0,0,85,87,1,0,0,0,86,84,1,0,0,0,87,88,
-        5,26,0,0,88,15,1,0,0,0,89,90,5,7,0,0,90,91,5,23,0,0,91,92,3,20,10,
-        0,92,93,5,28,0,0,93,94,3,20,10,0,94,95,5,24,0,0,95,107,1,0,0,0,96,
-        97,5,8,0,0,97,98,5,23,0,0,98,99,3,20,10,0,99,100,5,24,0,0,100,107,
-        1,0,0,0,101,102,5,9,0,0,102,103,5,23,0,0,103,104,3,20,10,0,104,105,
-        5,24,0,0,105,107,1,0,0,0,106,89,1,0,0,0,106,96,1,0,0,0,106,101,1,
-        0,0,0,107,17,1,0,0,0,108,109,3,20,10,0,109,110,7,1,0,0,110,111,3,
-        20,10,0,111,19,1,0,0,0,112,113,6,10,-1,0,113,114,3,22,11,0,114,120,
-        1,0,0,0,115,116,10,2,0,0,116,117,7,2,0,0,117,119,3,22,11,0,118,115,
-        1,0,0,0,119,122,1,0,0,0,120,118,1,0,0,0,120,121,1,0,0,0,121,21,1,
-        0,0,0,122,120,1,0,0,0,123,124,6,11,-1,0,124,125,3,24,12,0,125,131,
-        1,0,0,0,126,127,10,2,0,0,127,128,7,3,0,0,128,130,3,24,12,0,129,126,
-        1,0,0,0,130,133,1,0,0,0,131,129,1,0,0,0,131,132,1,0,0,0,132,23,1,
-        0,0,0,133,131,1,0,0,0,134,135,7,2,0,0,135,138,3,24,12,0,136,138,
-        3,26,13,0,137,134,1,0,0,0,137,136,1,0,0,0,138,25,1,0,0,0,139,140,
-        5,23,0,0,140,141,3,20,10,0,141,142,5,24,0,0,142,155,1,0,0,0,143,
-        144,5,10,0,0,144,145,5,23,0,0,145,146,3,20,10,0,146,147,5,28,0,0,
-        147,148,3,20,10,0,148,149,5,24,0,0,149,155,1,0,0,0,150,155,5,30,
-        0,0,151,155,5,29,0,0,152,155,5,31,0,0,153,155,5,32,0,0,154,139,1,
-        0,0,0,154,143,1,0,0,0,154,150,1,0,0,0,154,151,1,0,0,0,154,152,1,
-        0,0,0,154,153,1,0,0,0,155,27,1,0,0,0,10,31,47,53,68,84,106,120,131,
-        137,154
+        2,14,7,14,1,0,5,0,32,8,0,10,0,12,0,35,9,0,1,0,1,0,1,1,1,1,1,1,1,
+        1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1,51,8,1,1,2,1,2,1,2,1,2,3,2,
+        57,8,2,1,3,1,3,1,3,1,3,1,4,1,4,1,5,1,5,1,5,1,5,1,5,1,5,1,5,3,5,72,
+        8,5,1,6,1,6,1,6,1,6,1,6,1,6,1,6,1,6,1,6,1,6,1,7,1,7,1,7,1,7,1,7,
+        1,7,1,8,1,8,5,8,92,8,8,10,8,12,8,95,9,8,1,8,1,8,1,9,1,9,1,9,1,9,
+        1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,1,9,3,9,116,8,9,
+        1,10,1,10,1,10,1,10,1,10,1,10,1,10,1,10,1,10,1,10,1,10,3,10,129,
+        8,10,1,10,1,10,1,10,1,10,1,10,1,10,5,10,137,8,10,10,10,12,10,140,
+        9,10,1,11,1,11,1,11,1,11,1,11,1,11,5,11,148,8,11,10,11,12,11,151,
+        9,11,1,12,1,12,1,12,1,12,1,12,1,12,5,12,159,8,12,10,12,12,12,162,
+        9,12,1,13,1,13,1,13,3,13,167,8,13,1,14,1,14,1,14,1,14,1,14,1,14,
+        1,14,1,14,1,14,1,14,1,14,1,14,1,14,1,14,1,14,3,14,184,8,14,1,14,
+        0,3,20,22,24,15,0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,0,4,1,0,
+        1,3,1,0,15,20,1,0,22,23,1,0,24,26,193,0,33,1,0,0,0,2,50,1,0,0,0,
+        4,52,1,0,0,0,6,58,1,0,0,0,8,62,1,0,0,0,10,64,1,0,0,0,12,73,1,0,0,
+        0,14,83,1,0,0,0,16,89,1,0,0,0,18,115,1,0,0,0,20,128,1,0,0,0,22,141,
+        1,0,0,0,24,152,1,0,0,0,26,166,1,0,0,0,28,183,1,0,0,0,30,32,3,2,1,
+        0,31,30,1,0,0,0,32,35,1,0,0,0,33,31,1,0,0,0,33,34,1,0,0,0,34,36,
+        1,0,0,0,35,33,1,0,0,0,36,37,5,0,0,1,37,1,1,0,0,0,38,39,3,4,2,0,39,
+        40,5,31,0,0,40,51,1,0,0,0,41,42,3,6,3,0,42,43,5,31,0,0,43,51,1,0,
+        0,0,44,51,3,10,5,0,45,51,3,12,6,0,46,51,3,14,7,0,47,48,3,18,9,0,
+        48,49,5,31,0,0,49,51,1,0,0,0,50,38,1,0,0,0,50,41,1,0,0,0,50,44,1,
+        0,0,0,50,45,1,0,0,0,50,46,1,0,0,0,50,47,1,0,0,0,51,3,1,0,0,0,52,
+        53,3,8,4,0,53,56,5,36,0,0,54,55,5,21,0,0,55,57,3,22,11,0,56,54,1,
+        0,0,0,56,57,1,0,0,0,57,5,1,0,0,0,58,59,5,36,0,0,59,60,5,21,0,0,60,
+        61,3,22,11,0,61,7,1,0,0,0,62,63,7,0,0,0,63,9,1,0,0,0,64,65,5,4,0,
+        0,65,66,5,27,0,0,66,67,3,20,10,0,67,68,5,28,0,0,68,71,3,16,8,0,69,
+        70,5,5,0,0,70,72,3,16,8,0,71,69,1,0,0,0,71,72,1,0,0,0,72,11,1,0,
+        0,0,73,74,5,6,0,0,74,75,5,27,0,0,75,76,3,4,2,0,76,77,5,31,0,0,77,
+        78,3,20,10,0,78,79,5,31,0,0,79,80,3,6,3,0,80,81,5,28,0,0,81,82,3,
+        16,8,0,82,13,1,0,0,0,83,84,5,7,0,0,84,85,5,27,0,0,85,86,3,20,10,
+        0,86,87,5,28,0,0,87,88,3,16,8,0,88,15,1,0,0,0,89,93,5,29,0,0,90,
+        92,3,2,1,0,91,90,1,0,0,0,92,95,1,0,0,0,93,91,1,0,0,0,93,94,1,0,0,
+        0,94,96,1,0,0,0,95,93,1,0,0,0,96,97,5,30,0,0,97,17,1,0,0,0,98,99,
+        5,8,0,0,99,100,5,27,0,0,100,101,3,22,11,0,101,102,5,32,0,0,102,103,
+        3,22,11,0,103,104,5,28,0,0,104,116,1,0,0,0,105,106,5,9,0,0,106,107,
+        5,27,0,0,107,108,3,22,11,0,108,109,5,28,0,0,109,116,1,0,0,0,110,
+        111,5,10,0,0,111,112,5,27,0,0,112,113,3,22,11,0,113,114,5,28,0,0,
+        114,116,1,0,0,0,115,98,1,0,0,0,115,105,1,0,0,0,115,110,1,0,0,0,116,
+        19,1,0,0,0,117,118,6,10,-1,0,118,119,5,14,0,0,119,129,3,20,10,5,
+        120,121,5,27,0,0,121,122,3,20,10,0,122,123,5,28,0,0,123,129,1,0,
+        0,0,124,125,3,22,11,0,125,126,7,1,0,0,126,127,3,22,11,0,127,129,
+        1,0,0,0,128,117,1,0,0,0,128,120,1,0,0,0,128,124,1,0,0,0,129,138,
+        1,0,0,0,130,131,10,4,0,0,131,132,5,12,0,0,132,137,3,20,10,5,133,
+        134,10,3,0,0,134,135,5,13,0,0,135,137,3,20,10,4,136,130,1,0,0,0,
+        136,133,1,0,0,0,137,140,1,0,0,0,138,136,1,0,0,0,138,139,1,0,0,0,
+        139,21,1,0,0,0,140,138,1,0,0,0,141,142,6,11,-1,0,142,143,3,24,12,
+        0,143,149,1,0,0,0,144,145,10,2,0,0,145,146,7,2,0,0,146,148,3,24,
+        12,0,147,144,1,0,0,0,148,151,1,0,0,0,149,147,1,0,0,0,149,150,1,0,
+        0,0,150,23,1,0,0,0,151,149,1,0,0,0,152,153,6,12,-1,0,153,154,3,26,
+        13,0,154,160,1,0,0,0,155,156,10,2,0,0,156,157,7,3,0,0,157,159,3,
+        26,13,0,158,155,1,0,0,0,159,162,1,0,0,0,160,158,1,0,0,0,160,161,
+        1,0,0,0,161,25,1,0,0,0,162,160,1,0,0,0,163,164,7,2,0,0,164,167,3,
+        26,13,0,165,167,3,28,14,0,166,163,1,0,0,0,166,165,1,0,0,0,167,27,
+        1,0,0,0,168,169,5,27,0,0,169,170,3,22,11,0,170,171,5,28,0,0,171,
+        184,1,0,0,0,172,173,5,11,0,0,173,174,5,27,0,0,174,175,3,22,11,0,
+        175,176,5,32,0,0,176,177,3,22,11,0,177,178,5,28,0,0,178,184,1,0,
+        0,0,179,184,5,34,0,0,180,184,5,33,0,0,181,184,5,35,0,0,182,184,5,
+        36,0,0,183,168,1,0,0,0,183,172,1,0,0,0,183,179,1,0,0,0,183,180,1,
+        0,0,0,183,181,1,0,0,0,183,182,1,0,0,0,184,29,1,0,0,0,13,33,50,56,
+        71,93,115,128,136,138,149,160,166,183
     ]
 
 class RunDSLParser ( Parser ):
@@ -75,17 +86,19 @@ class RunDSLParser ( Parser ):
     sharedContextCache = PredictionContextCache()
 
     literalNames = [ "<INVALID>", "'int'", "'float'", "'string'", "'if'", 
-                     "'else'", "'for'", "'correr'", "'descansar'", "'mostrar'", 
-                     "'pow'", "'=='", "'!='", "'<='", "'>='", "'<'", "'>'", 
-                     "'='", "'+'", "'-'", "'*'", "'/'", "'%'", "'('", "')'", 
-                     "'{'", "'}'", "';'", "','" ]
+                     "'else'", "'for'", "'while'", "'correr'", "'descansar'", 
+                     "'mostrar'", "'pow'", "'&&'", "'||'", "'!'", "'=='", 
+                     "'!='", "'<='", "'>='", "'<'", "'>'", "'='", "'+'", 
+                     "'-'", "'*'", "'/'", "'%'", "'('", "')'", "'{'", "'}'", 
+                     "';'", "','" ]
 
     symbolicNames = [ "<INVALID>", "INT_TYPE", "FLOAT_TYPE", "STRING_TYPE", 
-                      "IF", "ELSE", "FOR", "CORRER", "DESCANSAR", "MOSTRAR", 
-                      "POW", "EQ", "NEQ", "LE", "GE", "LT", "GT", "ASSIGN", 
-                      "PLUS", "MINUS", "MULT", "DIV", "MOD", "LPAREN", "RPAREN", 
-                      "LBRACE", "RBRACE", "SEMI", "COMMA", "FLOAT", "INT", 
-                      "STRING", "ID", "COMMENT", "WS" ]
+                      "IF", "ELSE", "FOR", "WHILE", "CORRER", "DESCANSAR", 
+                      "MOSTRAR", "POW", "AND", "OR", "NOT", "EQ", "NEQ", 
+                      "LE", "GE", "LT", "GT", "ASSIGN", "PLUS", "MINUS", 
+                      "MULT", "DIV", "MOD", "LPAREN", "RPAREN", "LBRACE", 
+                      "RBRACE", "SEMI", "COMMA", "FLOAT", "INT", "STRING", 
+                      "ID", "COMMENT", "WS" ]
 
     RULE_programa = 0
     RULE_comando = 1
@@ -94,17 +107,18 @@ class RunDSLParser ( Parser ):
     RULE_tipo = 4
     RULE_condicional = 5
     RULE_lacoFor = 6
-    RULE_bloco = 7
-    RULE_comandoNativo = 8
-    RULE_exprLogica = 9
-    RULE_expr = 10
-    RULE_term = 11
-    RULE_unary = 12
-    RULE_primary = 13
+    RULE_lacoWhile = 7
+    RULE_bloco = 8
+    RULE_comandoNativo = 9
+    RULE_exprLogica = 10
+    RULE_expr = 11
+    RULE_term = 12
+    RULE_unary = 13
+    RULE_primary = 14
 
     ruleNames =  [ "programa", "comando", "declaracao", "atribuicao", "tipo", 
-                   "condicional", "lacoFor", "bloco", "comandoNativo", "exprLogica", 
-                   "expr", "term", "unary", "primary" ]
+                   "condicional", "lacoFor", "lacoWhile", "bloco", "comandoNativo", 
+                   "exprLogica", "expr", "term", "unary", "primary" ]
 
     EOF = Token.EOF
     INT_TYPE=1
@@ -113,34 +127,38 @@ class RunDSLParser ( Parser ):
     IF=4
     ELSE=5
     FOR=6
-    CORRER=7
-    DESCANSAR=8
-    MOSTRAR=9
-    POW=10
-    EQ=11
-    NEQ=12
-    LE=13
-    GE=14
-    LT=15
-    GT=16
-    ASSIGN=17
-    PLUS=18
-    MINUS=19
-    MULT=20
-    DIV=21
-    MOD=22
-    LPAREN=23
-    RPAREN=24
-    LBRACE=25
-    RBRACE=26
-    SEMI=27
-    COMMA=28
-    FLOAT=29
-    INT=30
-    STRING=31
-    ID=32
-    COMMENT=33
-    WS=34
+    WHILE=7
+    CORRER=8
+    DESCANSAR=9
+    MOSTRAR=10
+    POW=11
+    AND=12
+    OR=13
+    NOT=14
+    EQ=15
+    NEQ=16
+    LE=17
+    GE=18
+    LT=19
+    GT=20
+    ASSIGN=21
+    PLUS=22
+    MINUS=23
+    MULT=24
+    DIV=25
+    MOD=26
+    LPAREN=27
+    RPAREN=28
+    LBRACE=29
+    RBRACE=30
+    SEMI=31
+    COMMA=32
+    FLOAT=33
+    INT=34
+    STRING=35
+    ID=36
+    COMMENT=37
+    WS=38
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -187,17 +205,17 @@ class RunDSLParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 31
+            self.state = 33
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 4294968286) != 0):
-                self.state = 28
+            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 68719478750) != 0):
+                self.state = 30
                 self.comando()
-                self.state = 33
+                self.state = 35
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
-            self.state = 34
+            self.state = 36
             self.match(RunDSLParser.EOF)
         except RecognitionException as re:
             localctx.exception = re
@@ -234,6 +252,10 @@ class RunDSLParser ( Parser ):
             return self.getTypedRuleContext(RunDSLParser.LacoForContext,0)
 
 
+        def lacoWhile(self):
+            return self.getTypedRuleContext(RunDSLParser.LacoWhileContext,0)
+
+
         def comandoNativo(self):
             return self.getTypedRuleContext(RunDSLParser.ComandoNativoContext,0)
 
@@ -255,38 +277,43 @@ class RunDSLParser ( Parser ):
         localctx = RunDSLParser.ComandoContext(self, self._ctx, self.state)
         self.enterRule(localctx, 2, self.RULE_comando)
         try:
-            self.state = 47
+            self.state = 50
             self._errHandler.sync(self)
             token = self._input.LA(1)
             if token in [1, 2, 3]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 36
+                self.state = 38
                 self.declaracao()
-                self.state = 37
+                self.state = 39
                 self.match(RunDSLParser.SEMI)
                 pass
-            elif token in [32]:
+            elif token in [36]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 39
+                self.state = 41
                 self.atribuicao()
-                self.state = 40
+                self.state = 42
                 self.match(RunDSLParser.SEMI)
                 pass
             elif token in [4]:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 42
+                self.state = 44
                 self.condicional()
                 pass
             elif token in [6]:
                 self.enterOuterAlt(localctx, 4)
-                self.state = 43
+                self.state = 45
                 self.lacoFor()
                 pass
-            elif token in [7, 8, 9]:
+            elif token in [7]:
                 self.enterOuterAlt(localctx, 5)
-                self.state = 44
+                self.state = 46
+                self.lacoWhile()
+                pass
+            elif token in [8, 9, 10]:
+                self.enterOuterAlt(localctx, 6)
+                self.state = 47
                 self.comandoNativo()
-                self.state = 45
+                self.state = 48
                 self.match(RunDSLParser.SEMI)
                 pass
             else:
@@ -341,17 +368,17 @@ class RunDSLParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 49
+            self.state = 52
             self.tipo()
-            self.state = 50
-            self.match(RunDSLParser.ID)
             self.state = 53
+            self.match(RunDSLParser.ID)
+            self.state = 56
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            if _la==17:
-                self.state = 51
+            if _la==21:
+                self.state = 54
                 self.match(RunDSLParser.ASSIGN)
-                self.state = 52
+                self.state = 55
                 self.expr(0)
 
 
@@ -399,11 +426,11 @@ class RunDSLParser ( Parser ):
         self.enterRule(localctx, 6, self.RULE_atribuicao)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 55
+            self.state = 58
             self.match(RunDSLParser.ID)
-            self.state = 56
+            self.state = 59
             self.match(RunDSLParser.ASSIGN)
-            self.state = 57
+            self.state = 60
             self.expr(0)
         except RecognitionException as re:
             localctx.exception = re
@@ -449,7 +476,7 @@ class RunDSLParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 59
+            self.state = 62
             _la = self._input.LA(1)
             if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 14) != 0)):
                 self._errHandler.recoverInline(self)
@@ -514,23 +541,23 @@ class RunDSLParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 61
-            self.match(RunDSLParser.IF)
-            self.state = 62
-            self.match(RunDSLParser.LPAREN)
-            self.state = 63
-            self.exprLogica()
             self.state = 64
-            self.match(RunDSLParser.RPAREN)
+            self.match(RunDSLParser.IF)
             self.state = 65
-            self.bloco()
+            self.match(RunDSLParser.LPAREN)
+            self.state = 66
+            self.exprLogica(0)
+            self.state = 67
+            self.match(RunDSLParser.RPAREN)
             self.state = 68
+            self.bloco()
+            self.state = 71
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             if _la==5:
-                self.state = 66
+                self.state = 69
                 self.match(RunDSLParser.ELSE)
-                self.state = 67
+                self.state = 70
                 self.bloco()
 
 
@@ -599,23 +626,84 @@ class RunDSLParser ( Parser ):
         self.enterRule(localctx, 12, self.RULE_lacoFor)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 70
-            self.match(RunDSLParser.FOR)
-            self.state = 71
-            self.match(RunDSLParser.LPAREN)
-            self.state = 72
-            self.declaracao()
             self.state = 73
-            self.match(RunDSLParser.SEMI)
+            self.match(RunDSLParser.FOR)
             self.state = 74
-            self.exprLogica()
+            self.match(RunDSLParser.LPAREN)
             self.state = 75
-            self.match(RunDSLParser.SEMI)
+            self.declaracao()
             self.state = 76
-            self.atribuicao()
+            self.match(RunDSLParser.SEMI)
             self.state = 77
-            self.match(RunDSLParser.RPAREN)
+            self.exprLogica(0)
             self.state = 78
+            self.match(RunDSLParser.SEMI)
+            self.state = 79
+            self.atribuicao()
+            self.state = 80
+            self.match(RunDSLParser.RPAREN)
+            self.state = 81
+            self.bloco()
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class LacoWhileContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+        def WHILE(self):
+            return self.getToken(RunDSLParser.WHILE, 0)
+
+        def LPAREN(self):
+            return self.getToken(RunDSLParser.LPAREN, 0)
+
+        def exprLogica(self):
+            return self.getTypedRuleContext(RunDSLParser.ExprLogicaContext,0)
+
+
+        def RPAREN(self):
+            return self.getToken(RunDSLParser.RPAREN, 0)
+
+        def bloco(self):
+            return self.getTypedRuleContext(RunDSLParser.BlocoContext,0)
+
+
+        def getRuleIndex(self):
+            return RunDSLParser.RULE_lacoWhile
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitLacoWhile" ):
+                return visitor.visitLacoWhile(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def lacoWhile(self):
+
+        localctx = RunDSLParser.LacoWhileContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 14, self.RULE_lacoWhile)
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 83
+            self.match(RunDSLParser.WHILE)
+            self.state = 84
+            self.match(RunDSLParser.LPAREN)
+            self.state = 85
+            self.exprLogica(0)
+            self.state = 86
+            self.match(RunDSLParser.RPAREN)
+            self.state = 87
             self.bloco()
         except RecognitionException as re:
             localctx.exception = re
@@ -661,23 +749,23 @@ class RunDSLParser ( Parser ):
     def bloco(self):
 
         localctx = RunDSLParser.BlocoContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 14, self.RULE_bloco)
+        self.enterRule(localctx, 16, self.RULE_bloco)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 80
+            self.state = 89
             self.match(RunDSLParser.LBRACE)
-            self.state = 84
+            self.state = 93
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 4294968286) != 0):
-                self.state = 81
+            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 68719478750) != 0):
+                self.state = 90
                 self.comando()
-                self.state = 86
+                self.state = 95
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
-            self.state = 87
+            self.state = 96
             self.match(RunDSLParser.RBRACE)
         except RecognitionException as re:
             localctx.exception = re
@@ -783,49 +871,49 @@ class RunDSLParser ( Parser ):
     def comandoNativo(self):
 
         localctx = RunDSLParser.ComandoNativoContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 16, self.RULE_comandoNativo)
+        self.enterRule(localctx, 18, self.RULE_comandoNativo)
         try:
-            self.state = 106
+            self.state = 115
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [7]:
+            if token in [8]:
                 localctx = RunDSLParser.CmdCorrerContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
-                self.state = 89
-                self.match(RunDSLParser.CORRER)
-                self.state = 90
-                self.match(RunDSLParser.LPAREN)
-                self.state = 91
-                self.expr(0)
-                self.state = 92
-                self.match(RunDSLParser.COMMA)
-                self.state = 93
-                self.expr(0)
-                self.state = 94
-                self.match(RunDSLParser.RPAREN)
-                pass
-            elif token in [8]:
-                localctx = RunDSLParser.CmdDescansarContext(self, localctx)
-                self.enterOuterAlt(localctx, 2)
-                self.state = 96
-                self.match(RunDSLParser.DESCANSAR)
-                self.state = 97
-                self.match(RunDSLParser.LPAREN)
                 self.state = 98
-                self.expr(0)
+                self.match(RunDSLParser.CORRER)
                 self.state = 99
+                self.match(RunDSLParser.LPAREN)
+                self.state = 100
+                self.expr(0)
+                self.state = 101
+                self.match(RunDSLParser.COMMA)
+                self.state = 102
+                self.expr(0)
+                self.state = 103
                 self.match(RunDSLParser.RPAREN)
                 pass
             elif token in [9]:
+                localctx = RunDSLParser.CmdDescansarContext(self, localctx)
+                self.enterOuterAlt(localctx, 2)
+                self.state = 105
+                self.match(RunDSLParser.DESCANSAR)
+                self.state = 106
+                self.match(RunDSLParser.LPAREN)
+                self.state = 107
+                self.expr(0)
+                self.state = 108
+                self.match(RunDSLParser.RPAREN)
+                pass
+            elif token in [10]:
                 localctx = RunDSLParser.CmdMostrarContext(self, localctx)
                 self.enterOuterAlt(localctx, 3)
-                self.state = 101
+                self.state = 110
                 self.match(RunDSLParser.MOSTRAR)
-                self.state = 102
+                self.state = 111
                 self.match(RunDSLParser.LPAREN)
-                self.state = 103
+                self.state = 112
                 self.expr(0)
-                self.state = 104
+                self.state = 113
                 self.match(RunDSLParser.RPAREN)
                 pass
             else:
@@ -846,7 +934,85 @@ class RunDSLParser ( Parser ):
         def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
             super().__init__(parent, invokingState)
             self.parser = parser
+
+
+        def getRuleIndex(self):
+            return RunDSLParser.RULE_exprLogica
+
+     
+        def copyFrom(self, ctx:ParserRuleContext):
+            super().copyFrom(ctx)
+
+
+    class CondOrContext(ExprLogicaContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a RunDSLParser.ExprLogicaContext
+            super().__init__(parser)
+            self.copyFrom(ctx)
+
+        def exprLogica(self, i:int=None):
+            if i is None:
+                return self.getTypedRuleContexts(RunDSLParser.ExprLogicaContext)
+            else:
+                return self.getTypedRuleContext(RunDSLParser.ExprLogicaContext,i)
+
+        def OR(self):
+            return self.getToken(RunDSLParser.OR, 0)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitCondOr" ):
+                return visitor.visitCondOr(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+    class CondAndContext(ExprLogicaContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a RunDSLParser.ExprLogicaContext
+            super().__init__(parser)
+            self.copyFrom(ctx)
+
+        def exprLogica(self, i:int=None):
+            if i is None:
+                return self.getTypedRuleContexts(RunDSLParser.ExprLogicaContext)
+            else:
+                return self.getTypedRuleContext(RunDSLParser.ExprLogicaContext,i)
+
+        def AND(self):
+            return self.getToken(RunDSLParser.AND, 0)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitCondAnd" ):
+                return visitor.visitCondAnd(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+    class CondNotContext(ExprLogicaContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a RunDSLParser.ExprLogicaContext
+            super().__init__(parser)
+            self.copyFrom(ctx)
+
+        def NOT(self):
+            return self.getToken(RunDSLParser.NOT, 0)
+        def exprLogica(self):
+            return self.getTypedRuleContext(RunDSLParser.ExprLogicaContext,0)
+
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitCondNot" ):
+                return visitor.visitCondNot(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+    class CondCmpContext(ExprLogicaContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a RunDSLParser.ExprLogicaContext
+            super().__init__(parser)
             self.op = None # Token
+            self.copyFrom(ctx)
 
         def expr(self, i:int=None):
             if i is None:
@@ -854,62 +1020,152 @@ class RunDSLParser ( Parser ):
             else:
                 return self.getTypedRuleContext(RunDSLParser.ExprContext,i)
 
-
         def EQ(self):
             return self.getToken(RunDSLParser.EQ, 0)
-
         def NEQ(self):
             return self.getToken(RunDSLParser.NEQ, 0)
-
         def LT(self):
             return self.getToken(RunDSLParser.LT, 0)
-
         def GT(self):
             return self.getToken(RunDSLParser.GT, 0)
-
         def LE(self):
             return self.getToken(RunDSLParser.LE, 0)
-
         def GE(self):
             return self.getToken(RunDSLParser.GE, 0)
 
-        def getRuleIndex(self):
-            return RunDSLParser.RULE_exprLogica
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitCondCmp" ):
+                return visitor.visitCondCmp(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+    class CondParensContext(ExprLogicaContext):
+
+        def __init__(self, parser, ctx:ParserRuleContext): # actually a RunDSLParser.ExprLogicaContext
+            super().__init__(parser)
+            self.copyFrom(ctx)
+
+        def LPAREN(self):
+            return self.getToken(RunDSLParser.LPAREN, 0)
+        def exprLogica(self):
+            return self.getTypedRuleContext(RunDSLParser.ExprLogicaContext,0)
+
+        def RPAREN(self):
+            return self.getToken(RunDSLParser.RPAREN, 0)
 
         def accept(self, visitor:ParseTreeVisitor):
-            if hasattr( visitor, "visitExprLogica" ):
-                return visitor.visitExprLogica(self)
+            if hasattr( visitor, "visitCondParens" ):
+                return visitor.visitCondParens(self)
             else:
                 return visitor.visitChildren(self)
 
 
 
-
-    def exprLogica(self):
-
-        localctx = RunDSLParser.ExprLogicaContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 18, self.RULE_exprLogica)
+    def exprLogica(self, _p:int=0):
+        _parentctx = self._ctx
+        _parentState = self.state
+        localctx = RunDSLParser.ExprLogicaContext(self, self._ctx, _parentState)
+        _prevctx = localctx
+        _startState = 20
+        self.enterRecursionRule(localctx, 20, self.RULE_exprLogica, _p)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 108
-            self.expr(0)
-            self.state = 109
-            localctx.op = self._input.LT(1)
-            _la = self._input.LA(1)
-            if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 129024) != 0)):
-                localctx.op = self._errHandler.recoverInline(self)
-            else:
-                self._errHandler.reportMatch(self)
-                self.consume()
-            self.state = 110
-            self.expr(0)
+            self.state = 128
+            self._errHandler.sync(self)
+            la_ = self._interp.adaptivePredict(self._input,6,self._ctx)
+            if la_ == 1:
+                localctx = RunDSLParser.CondNotContext(self, localctx)
+                self._ctx = localctx
+                _prevctx = localctx
+
+                self.state = 118
+                self.match(RunDSLParser.NOT)
+                self.state = 119
+                self.exprLogica(5)
+                pass
+
+            elif la_ == 2:
+                localctx = RunDSLParser.CondParensContext(self, localctx)
+                self._ctx = localctx
+                _prevctx = localctx
+                self.state = 120
+                self.match(RunDSLParser.LPAREN)
+                self.state = 121
+                self.exprLogica(0)
+                self.state = 122
+                self.match(RunDSLParser.RPAREN)
+                pass
+
+            elif la_ == 3:
+                localctx = RunDSLParser.CondCmpContext(self, localctx)
+                self._ctx = localctx
+                _prevctx = localctx
+                self.state = 124
+                self.expr(0)
+                self.state = 125
+                localctx.op = self._input.LT(1)
+                _la = self._input.LA(1)
+                if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 2064384) != 0)):
+                    localctx.op = self._errHandler.recoverInline(self)
+                else:
+                    self._errHandler.reportMatch(self)
+                    self.consume()
+                self.state = 126
+                self.expr(0)
+                pass
+
+
+            self._ctx.stop = self._input.LT(-1)
+            self.state = 138
+            self._errHandler.sync(self)
+            _alt = self._interp.adaptivePredict(self._input,8,self._ctx)
+            while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
+                if _alt==1:
+                    if self._parseListeners is not None:
+                        self.triggerExitRuleEvent()
+                    _prevctx = localctx
+                    self.state = 136
+                    self._errHandler.sync(self)
+                    la_ = self._interp.adaptivePredict(self._input,7,self._ctx)
+                    if la_ == 1:
+                        localctx = RunDSLParser.CondAndContext(self, RunDSLParser.ExprLogicaContext(self, _parentctx, _parentState))
+                        self.pushNewRecursionContext(localctx, _startState, self.RULE_exprLogica)
+                        self.state = 130
+                        if not self.precpred(self._ctx, 4):
+                            from antlr4.error.Errors import FailedPredicateException
+                            raise FailedPredicateException(self, "self.precpred(self._ctx, 4)")
+                        self.state = 131
+                        self.match(RunDSLParser.AND)
+                        self.state = 132
+                        self.exprLogica(5)
+                        pass
+
+                    elif la_ == 2:
+                        localctx = RunDSLParser.CondOrContext(self, RunDSLParser.ExprLogicaContext(self, _parentctx, _parentState))
+                        self.pushNewRecursionContext(localctx, _startState, self.RULE_exprLogica)
+                        self.state = 133
+                        if not self.precpred(self._ctx, 3):
+                            from antlr4.error.Errors import FailedPredicateException
+                            raise FailedPredicateException(self, "self.precpred(self._ctx, 3)")
+                        self.state = 134
+                        self.match(RunDSLParser.OR)
+                        self.state = 135
+                        self.exprLogica(4)
+                        pass
+
+             
+                self.state = 140
+                self._errHandler.sync(self)
+                _alt = self._interp.adaptivePredict(self._input,8,self._ctx)
+
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)
             self._errHandler.recover(self, re)
         finally:
-            self.exitRule()
+            self.unrollRecursionContexts(_parentctx)
         return localctx
 
 
@@ -977,8 +1233,8 @@ class RunDSLParser ( Parser ):
         _parentState = self.state
         localctx = RunDSLParser.ExprContext(self, self._ctx, _parentState)
         _prevctx = localctx
-        _startState = 20
-        self.enterRecursionRule(localctx, 20, self.RULE_expr, _p)
+        _startState = 22
+        self.enterRecursionRule(localctx, 22, self.RULE_expr, _p)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
@@ -986,12 +1242,12 @@ class RunDSLParser ( Parser ):
             self._ctx = localctx
             _prevctx = localctx
 
-            self.state = 113
+            self.state = 142
             self.term(0)
             self._ctx.stop = self._input.LT(-1)
-            self.state = 120
+            self.state = 149
             self._errHandler.sync(self)
-            _alt = self._interp.adaptivePredict(self._input,6,self._ctx)
+            _alt = self._interp.adaptivePredict(self._input,9,self._ctx)
             while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
                 if _alt==1:
                     if self._parseListeners is not None:
@@ -999,23 +1255,23 @@ class RunDSLParser ( Parser ):
                     _prevctx = localctx
                     localctx = RunDSLParser.AddSubContext(self, RunDSLParser.ExprContext(self, _parentctx, _parentState))
                     self.pushNewRecursionContext(localctx, _startState, self.RULE_expr)
-                    self.state = 115
+                    self.state = 144
                     if not self.precpred(self._ctx, 2):
                         from antlr4.error.Errors import FailedPredicateException
                         raise FailedPredicateException(self, "self.precpred(self._ctx, 2)")
-                    self.state = 116
+                    self.state = 145
                     localctx.op = self._input.LT(1)
                     _la = self._input.LA(1)
-                    if not(_la==18 or _la==19):
+                    if not(_la==22 or _la==23):
                         localctx.op = self._errHandler.recoverInline(self)
                     else:
                         self._errHandler.reportMatch(self)
                         self.consume()
-                    self.state = 117
+                    self.state = 146
                     self.term(0) 
-                self.state = 122
+                self.state = 151
                 self._errHandler.sync(self)
-                _alt = self._interp.adaptivePredict(self._input,6,self._ctx)
+                _alt = self._interp.adaptivePredict(self._input,9,self._ctx)
 
         except RecognitionException as re:
             localctx.exception = re
@@ -1092,8 +1348,8 @@ class RunDSLParser ( Parser ):
         _parentState = self.state
         localctx = RunDSLParser.TermContext(self, self._ctx, _parentState)
         _prevctx = localctx
-        _startState = 22
-        self.enterRecursionRule(localctx, 22, self.RULE_term, _p)
+        _startState = 24
+        self.enterRecursionRule(localctx, 24, self.RULE_term, _p)
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
@@ -1101,12 +1357,12 @@ class RunDSLParser ( Parser ):
             self._ctx = localctx
             _prevctx = localctx
 
-            self.state = 124
+            self.state = 153
             self.unary()
             self._ctx.stop = self._input.LT(-1)
-            self.state = 131
+            self.state = 160
             self._errHandler.sync(self)
-            _alt = self._interp.adaptivePredict(self._input,7,self._ctx)
+            _alt = self._interp.adaptivePredict(self._input,10,self._ctx)
             while _alt!=2 and _alt!=ATN.INVALID_ALT_NUMBER:
                 if _alt==1:
                     if self._parseListeners is not None:
@@ -1114,23 +1370,23 @@ class RunDSLParser ( Parser ):
                     _prevctx = localctx
                     localctx = RunDSLParser.MulDivModContext(self, RunDSLParser.TermContext(self, _parentctx, _parentState))
                     self.pushNewRecursionContext(localctx, _startState, self.RULE_term)
-                    self.state = 126
+                    self.state = 155
                     if not self.precpred(self._ctx, 2):
                         from antlr4.error.Errors import FailedPredicateException
                         raise FailedPredicateException(self, "self.precpred(self._ctx, 2)")
-                    self.state = 127
+                    self.state = 156
                     localctx.op = self._input.LT(1)
                     _la = self._input.LA(1)
-                    if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 7340032) != 0)):
+                    if not((((_la) & ~0x3f) == 0 and ((1 << _la) & 117440512) != 0)):
                         localctx.op = self._errHandler.recoverInline(self)
                     else:
                         self._errHandler.reportMatch(self)
                         self.consume()
-                    self.state = 128
+                    self.state = 157
                     self.unary() 
-                self.state = 133
+                self.state = 162
                 self._errHandler.sync(self)
-                _alt = self._interp.adaptivePredict(self._input,7,self._ctx)
+                _alt = self._interp.adaptivePredict(self._input,10,self._ctx)
 
         except RecognitionException as re:
             localctx.exception = re
@@ -1201,30 +1457,30 @@ class RunDSLParser ( Parser ):
     def unary(self):
 
         localctx = RunDSLParser.UnaryContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 24, self.RULE_unary)
+        self.enterRule(localctx, 26, self.RULE_unary)
         self._la = 0 # Token type
         try:
-            self.state = 137
+            self.state = 166
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [18, 19]:
+            if token in [22, 23]:
                 localctx = RunDSLParser.UnaryOpContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
-                self.state = 134
+                self.state = 163
                 localctx.op = self._input.LT(1)
                 _la = self._input.LA(1)
-                if not(_la==18 or _la==19):
+                if not(_la==22 or _la==23):
                     localctx.op = self._errHandler.recoverInline(self)
                 else:
                     self._errHandler.reportMatch(self)
                     self.consume()
-                self.state = 135
+                self.state = 164
                 self.unary()
                 pass
-            elif token in [10, 23, 29, 30, 31, 32]:
+            elif token in [11, 27, 33, 34, 35, 36]:
                 localctx = RunDSLParser.ToPrimaryContext(self, localctx)
                 self.enterOuterAlt(localctx, 2)
-                self.state = 136
+                self.state = 165
                 self.primary()
                 pass
             else:
@@ -1373,59 +1629,59 @@ class RunDSLParser ( Parser ):
     def primary(self):
 
         localctx = RunDSLParser.PrimaryContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 26, self.RULE_primary)
+        self.enterRule(localctx, 28, self.RULE_primary)
         try:
-            self.state = 154
+            self.state = 183
             self._errHandler.sync(self)
             token = self._input.LA(1)
-            if token in [23]:
+            if token in [27]:
                 localctx = RunDSLParser.ParensContext(self, localctx)
                 self.enterOuterAlt(localctx, 1)
-                self.state = 139
+                self.state = 168
                 self.match(RunDSLParser.LPAREN)
-                self.state = 140
+                self.state = 169
                 self.expr(0)
-                self.state = 141
+                self.state = 170
                 self.match(RunDSLParser.RPAREN)
                 pass
-            elif token in [10]:
+            elif token in [11]:
                 localctx = RunDSLParser.PowContext(self, localctx)
                 self.enterOuterAlt(localctx, 2)
-                self.state = 143
+                self.state = 172
                 self.match(RunDSLParser.POW)
-                self.state = 144
+                self.state = 173
                 self.match(RunDSLParser.LPAREN)
-                self.state = 145
+                self.state = 174
                 self.expr(0)
-                self.state = 146
+                self.state = 175
                 self.match(RunDSLParser.COMMA)
-                self.state = 147
+                self.state = 176
                 self.expr(0)
-                self.state = 148
+                self.state = 177
                 self.match(RunDSLParser.RPAREN)
                 pass
-            elif token in [30]:
+            elif token in [34]:
                 localctx = RunDSLParser.IntLitContext(self, localctx)
                 self.enterOuterAlt(localctx, 3)
-                self.state = 150
+                self.state = 179
                 self.match(RunDSLParser.INT)
                 pass
-            elif token in [29]:
+            elif token in [33]:
                 localctx = RunDSLParser.FloatLitContext(self, localctx)
                 self.enterOuterAlt(localctx, 4)
-                self.state = 151
+                self.state = 180
                 self.match(RunDSLParser.FLOAT)
                 pass
-            elif token in [31]:
+            elif token in [35]:
                 localctx = RunDSLParser.StringLitContext(self, localctx)
                 self.enterOuterAlt(localctx, 5)
-                self.state = 152
+                self.state = 181
                 self.match(RunDSLParser.STRING)
                 pass
-            elif token in [32]:
+            elif token in [36]:
                 localctx = RunDSLParser.IdRefContext(self, localctx)
                 self.enterOuterAlt(localctx, 6)
-                self.state = 153
+                self.state = 182
                 self.match(RunDSLParser.ID)
                 pass
             else:
@@ -1444,21 +1700,31 @@ class RunDSLParser ( Parser ):
     def sempred(self, localctx:RuleContext, ruleIndex:int, predIndex:int):
         if self._predicates == None:
             self._predicates = dict()
-        self._predicates[10] = self.expr_sempred
-        self._predicates[11] = self.term_sempred
+        self._predicates[10] = self.exprLogica_sempred
+        self._predicates[11] = self.expr_sempred
+        self._predicates[12] = self.term_sempred
         pred = self._predicates.get(ruleIndex, None)
         if pred is None:
             raise Exception("No predicate with index:" + str(ruleIndex))
         else:
             return pred(localctx, predIndex)
 
-    def expr_sempred(self, localctx:ExprContext, predIndex:int):
+    def exprLogica_sempred(self, localctx:ExprLogicaContext, predIndex:int):
             if predIndex == 0:
+                return self.precpred(self._ctx, 4)
+         
+
+            if predIndex == 1:
+                return self.precpred(self._ctx, 3)
+         
+
+    def expr_sempred(self, localctx:ExprContext, predIndex:int):
+            if predIndex == 2:
                 return self.precpred(self._ctx, 2)
          
 
     def term_sempred(self, localctx:TermContext, predIndex:int):
-            if predIndex == 1:
+            if predIndex == 3:
                 return self.precpred(self._ctx, 2)
          
 

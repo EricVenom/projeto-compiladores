@@ -1,0 +1,6 @@
+// Comparacao invalida dentro de condicao composta
+int i = 0;
+string nome = "treino";
+while (i < 3 && nome > 5) {
+    i = i + 1;
+}

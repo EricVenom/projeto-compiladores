@@ -1,0 +1,4 @@
+// Atribuicao e declaracao com tipos incompativeis
+int voltas = 3;
+voltas = "tres";
+int total = "dez";

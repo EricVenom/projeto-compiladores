@@ -1,0 +1,2 @@
+[Erro semântico] Linha 3: variável 'pace' já declarada neste escopo.
+    3 | float pace = 6.0;

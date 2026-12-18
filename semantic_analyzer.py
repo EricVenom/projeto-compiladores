@@ -6,7 +6,10 @@ from ast_nodes import (
     ForStmt,
     IfStmt,
     IntLit,
+    LogicBin,
     LogicExpr,
+    NotExpr,
+    WhileStmt,
     PowExpr,
     Program,
     RestCmd,
@@ -107,6 +110,13 @@ class SemanticAnalyzer:
             self.symtab.pop_scope()
             self.symtab.pop_scope()
 
+        elif isinstance(node, WhileStmt):
+            self._check_logic(node.condition)
+            self.symtab.push_scope()
+            for stmt in node.body:
+                self._check_stmt(stmt)
+            self.symtab.pop_scope()
+
         elif isinstance(node, RunCmd):
             dt = self._check_expr(node.distance)
             pt = self._check_expr(node.pace)
@@ -123,7 +133,14 @@ class SemanticAnalyzer:
         elif isinstance(node, ShowCmd):
             self._check_expr(node.expr)
 
-    def _check_logic(self, node: LogicExpr):
+    def _check_logic(self, node):
+        if isinstance(node, LogicBin):
+            self._check_logic(node.left)
+            self._check_logic(node.right)
+            return
+        if isinstance(node, NotExpr):
+            self._check_logic(node.operand)
+            return
         lt = self._check_expr(node.left)
         rt = self._check_expr(node.right)
         if lt is None or rt is None:

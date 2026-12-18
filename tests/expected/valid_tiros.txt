@@ -1,0 +1,14 @@
+[INFO]      Tiros de 1km
+[CORRER]    1.00 km @ 4.50 min/km (tempo: 4.50 min)
+[DESCANSAR] 2.00 min
+[CORRER]    1.00 km @ 4.50 min/km (tempo: 4.50 min)
+[DESCANSAR] 2.00 min
+[CORRER]    1.00 km @ 4.50 min/km (tempo: 4.50 min)
+[DESCANSAR] 2.00 min
+[CORRER]    1.00 km @ 4.50 min/km (tempo: 4.50 min)
+[DESCANSAR] 2.00 min
+[CORRER]    1.00 km @ 4.50 min/km (tempo: 4.50 min)
+[CORRER]    0.50 km @ 6.30 min/km (tempo: 3.15 min)
+----------------------------------------------
+Resumo do treino: 5.50 km | Tempo total: 33.65 min
+----------------------------------------------

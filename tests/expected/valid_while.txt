@@ -1,0 +1,10 @@
+[CORRER]    1.00 km @ 5.00 min/km (tempo: 5.00 min)
+[INFO]      volta livre
+[CORRER]    1.00 km @ 5.00 min/km (tempo: 5.00 min)
+[DESCANSAR] 1.50 min
+[CORRER]    1.00 km @ 5.00 min/km (tempo: 5.00 min)
+[INFO]      volta livre
+[INFO]      4
+----------------------------------------------
+Resumo do treino: 3.00 km | Tempo total: 16.50 min
+----------------------------------------------

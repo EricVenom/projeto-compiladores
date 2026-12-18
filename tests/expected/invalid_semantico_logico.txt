@@ -1,0 +1,2 @@
+[Erro semântico] Linha 4: comparação '>' inválida entre 'string' e 'int'.
+    4 | while (i < 3 && nome > 5) {

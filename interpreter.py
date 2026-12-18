@@ -5,7 +5,10 @@ from ast_nodes import (
     ForStmt,
     IfStmt,
     IntLit,
+    LogicBin,
     LogicExpr,
+    NotExpr,
+    WhileStmt,
     PowExpr,
     Program,
     RestCmd,
@@ -94,6 +97,13 @@ class Interpreter:
                 self._exec_stmt(node.update)
             self.env.pop_scope()
 
+        elif isinstance(node, WhileStmt):
+            while self._eval_logic(node.condition):
+                self.env.push_scope()
+                for stmt in node.body:
+                    self._exec_stmt(stmt)
+                self.env.pop_scope()
+
         elif isinstance(node, RunCmd):
             dist = float(self._eval_expr(node.distance))
             pace = float(self._eval_expr(node.pace))
@@ -114,7 +124,13 @@ class Interpreter:
         elif isinstance(node, ShowCmd):
             print(f"[INFO]      {self._eval_expr(node.expr)}")
 
-    def _eval_logic(self, node: LogicExpr) -> bool:
+    def _eval_logic(self, node) -> bool:
+        if isinstance(node, LogicBin):
+            if node.op == "&&":  # curto-circuito
+                return self._eval_logic(node.left) and self._eval_logic(node.right)
+            return self._eval_logic(node.left) or self._eval_logic(node.right)
+        if isinstance(node, NotExpr):
+            return not self._eval_logic(node.operand)
         left = self._eval_expr(node.left)
         right = self._eval_expr(node.right)
         ops = {

@@ -1,0 +1,2 @@
+[Erro semântico] Linha 6: variável 'pace_extra' não declarada.
+    6 | mostrar(pace_extra);

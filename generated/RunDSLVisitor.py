@@ -44,6 +44,11 @@ class RunDSLVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by RunDSLParser#lacoWhile.
+    def visitLacoWhile(self, ctx:RunDSLParser.LacoWhileContext):
+        return self.visitChildren(ctx)
+
+
     # Visit a parse tree produced by RunDSLParser#bloco.
     def visitBloco(self, ctx:RunDSLParser.BlocoContext):
         return self.visitChildren(ctx)
@@ -64,8 +69,28 @@ class RunDSLVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
-    # Visit a parse tree produced by RunDSLParser#exprLogica.
-    def visitExprLogica(self, ctx:RunDSLParser.ExprLogicaContext):
+    # Visit a parse tree produced by RunDSLParser#CondOr.
+    def visitCondOr(self, ctx:RunDSLParser.CondOrContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by RunDSLParser#CondAnd.
+    def visitCondAnd(self, ctx:RunDSLParser.CondAndContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by RunDSLParser#CondNot.
+    def visitCondNot(self, ctx:RunDSLParser.CondNotContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by RunDSLParser#CondCmp.
+    def visitCondCmp(self, ctx:RunDSLParser.CondCmpContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by RunDSLParser#CondParens.
+    def visitCondParens(self, ctx:RunDSLParser.CondParensContext):
         return self.visitChildren(ctx)
 
 

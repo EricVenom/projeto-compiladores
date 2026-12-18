@@ -1,0 +1,4 @@
+[Erro semântico] Linha 3: operação '+' inválida entre 'int' e 'string'.
+    3 | float total = series + nome;
+[Erro semântico] Linha 4: argumento 'distancia' de 'correr' deve ser numérico, mas recebeu 'string'.
+    4 | correr(nome, 5.0);

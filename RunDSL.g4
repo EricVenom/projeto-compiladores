@@ -11,6 +11,7 @@ comando
     | atribuicao SEMI
     | condicional
     | lacoFor
+    | lacoWhile
     | comandoNativo SEMI
     ;
 
@@ -36,6 +37,10 @@ lacoFor
     : FOR LPAREN declaracao SEMI exprLogica SEMI atribuicao RPAREN bloco
     ;
 
+lacoWhile
+    : WHILE LPAREN exprLogica RPAREN bloco
+    ;
+
 bloco
     : LBRACE comando* RBRACE
     ;
@@ -46,8 +51,13 @@ comandoNativo
     | MOSTRAR LPAREN expr RPAREN             # CmdMostrar
     ;
 
+// Precedência (maior para menor): ! > && > ||
 exprLogica
-    : expr op=(EQ | NEQ | LT | GT | LE | GE) expr
+    : NOT exprLogica                                  # CondNot
+    | exprLogica AND exprLogica                       # CondAnd
+    | exprLogica OR exprLogica                        # CondOr
+    | LPAREN exprLogica RPAREN                        # CondParens
+    | expr op=(EQ | NEQ | LT | GT | LE | GE) expr     # CondCmp
     ;
 
 // Precedência (menor para maior): + -  <  * / %  <  unário  <  () e pow()
@@ -84,10 +94,16 @@ STRING_TYPE : 'string';
 IF          : 'if';
 ELSE        : 'else';
 FOR         : 'for';
+WHILE       : 'while';
 CORRER      : 'correr';
 DESCANSAR   : 'descansar';
 MOSTRAR     : 'mostrar';
 POW         : 'pow';
+
+// Operadores lógicos
+AND : '&&';
+OR  : '||';
+NOT : '!';
 
 // Operadores relacionais (2 caracteres antes de 1)
 EQ  : '==';

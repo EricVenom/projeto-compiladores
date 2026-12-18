@@ -1,0 +1,11 @@
+[INFO]      Longo com calculo
+[INFO]      -12.25
+[INFO]      5.666666666666667
+[INFO]      8
+[CORRER]    2.00 km @ 5.67 min/km (tempo: 11.33 min)
+[CORRER]    2.00 km @ 5.67 min/km (tempo: 11.33 min)
+[DESCANSAR] 1.50 min
+[CORRER]    2.00 km @ 5.67 min/km (tempo: 11.33 min)
+----------------------------------------------
+Resumo do treino: 6.00 km | Tempo total: 35.50 min
+----------------------------------------------

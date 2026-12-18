@@ -1,0 +1,4 @@
+[Erro semântico] Linha 3: atribuição inválida para 'voltas': esperado 'int', recebeu 'string'.
+    3 | voltas = "tres";
+[Erro semântico] Linha 4: tipo incompatível na declaração de 'total': esperado 'int', recebeu 'string'.
+    4 | int total = "dez";

@@ -1,0 +1,16 @@
+// Laco while + operadores logicos (&&, ||, !)
+float distancia = 0.0;
+int volta = 1;
+
+while (distancia < 3.0 && volta <= 10) {
+    correr(1.0, 5.0);
+    distancia = distancia + 1.0;
+
+    if (!(volta == 2) || distancia >= 3.0) {
+        mostrar("volta livre");
+    } else {
+        descansar(1.5);
+    }
+    volta = volta + 1;
+}
+mostrar(volta);
