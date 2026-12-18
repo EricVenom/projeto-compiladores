@@ -12,7 +12,7 @@ a distância total e o tempo total estimado.
 ```bash
 python -m venv venv
 # Windows (PowerShell): venv\Scripts\Activate.ps1   |   Git Bash: source venv/Scripts/activate
-pip install antlr4-python3-runtime==4.13.2
+pip install -r requirements.txt
 ```
 
 ## Como executar
