@@ -88,33 +88,21 @@ class SemanticAnalyzer:
 
         elif isinstance(node, IfStmt):
             self._check_logic(node.condition)
-            self.symtab.push_scope()
-            for stmt in node.then_body:
-                self._check_stmt(stmt)
-            self.symtab.pop_scope()
+            self._check_block(node.then_body)
             if node.else_body is not None:
-                self.symtab.push_scope()
-                for stmt in node.else_body:
-                    self._check_stmt(stmt)
-                self.symtab.pop_scope()
+                self._check_block(node.else_body)
 
         elif isinstance(node, ForStmt):
             self.symtab.push_scope()
             self._check_stmt(node.init)
             self._check_logic(node.condition)
             self._check_stmt(node.update)
-            self.symtab.push_scope()
-            for stmt in node.body:
-                self._check_stmt(stmt)
-            self.symtab.pop_scope()
+            self._check_block(node.body)
             self.symtab.pop_scope()
 
         elif isinstance(node, WhileStmt):
             self._check_logic(node.condition)
-            self.symtab.push_scope()
-            for stmt in node.body:
-                self._check_stmt(stmt)
-            self.symtab.pop_scope()
+            self._check_block(node.body)
 
         elif isinstance(node, RunCmd):
             dt = self._check_expr(node.distance)
@@ -131,6 +119,12 @@ class SemanticAnalyzer:
 
         elif isinstance(node, ShowCmd):
             self._check_expr(node.expr)
+
+    def _check_block(self, body):
+        self.symtab.push_scope()
+        for stmt in body:
+            self._check_stmt(stmt)
+        self.symtab.pop_scope()
 
     def _check_logic(self, node):
         if isinstance(node, LogicBin):
