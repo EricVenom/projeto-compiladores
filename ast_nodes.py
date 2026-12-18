@@ -75,7 +75,7 @@ class LogicExpr:
 
 @dataclass
 class LogicBin:
-    op: str  # "&&" ou "||"
+    op: str
     left: object
     right: object
     line: int
