@@ -1,7 +1,5 @@
 grammar RunDSL;
 
-// ===================== REGRAS SINTÁTICAS =====================
-
 programa
     : comando* EOF
     ;
@@ -84,8 +82,6 @@ primary
     | STRING                                 # StringLit
     | ID                                     # IdRef
     ;
-
-// ===================== TOKENS (REGRAS LÉXICAS) =====================
 
 // Palavras-chave (antes de ID)
 INT_TYPE    : 'int';
