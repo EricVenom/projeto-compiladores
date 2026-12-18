@@ -38,6 +38,8 @@ class Environment:
     def assign(self, name: str, value: object):
         for scope in reversed(self.scopes):
             if name in scope:
+                if isinstance(scope[name], float) and isinstance(value, int):
+                    value = float(value)
                 scope[name] = value
                 return
         raise RuntimeError(f"Variável '{name}' não declarada.")
